@@ -14,6 +14,6 @@ def can_create(people, total_sar):
 
 def order_status(total_sar):
     """Special rule: below 100 SAR the order is on hold."""
-    if total_sar > MIN_TOTAL_SAR:
+    if total_sar >= MIN_TOTAL_SAR:
         return "ready"
     return "on_hold"
