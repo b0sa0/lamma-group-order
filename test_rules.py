@@ -10,7 +10,8 @@ LIMIT_CASES = [
 # Format: ((total_sar,), expected result), # TC number
 SPECIAL_CASES = [
     ((50,), "on_hold"),  # starter example
-    ((99,),"on_hold"), #TC3
+    ((99,),"on_hold"),#TC3
+    ((100,),"ready") #TC4
 ]
 
 
