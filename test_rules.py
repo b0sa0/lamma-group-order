@@ -3,13 +3,15 @@ from rules import can_create, order_status
 # Format: ((people, total_sar), expected result), # TC number
 LIMIT_CASES = [
     ((4, 150), True),  # starter example
-    # add your 2 lines here
+    ((6,100), True), # TC1
+    ((6,99), False) #TC2
 ]
 
 # Format: ((total_sar,), expected result), # TC number
 SPECIAL_CASES = [
     ((50,), "on_hold"),  # starter example
-    # add your 2 lines here
+    ((99,),"on_hold"),#TC3
+    ((100,),"ready") #TC4
 ]
 
 
